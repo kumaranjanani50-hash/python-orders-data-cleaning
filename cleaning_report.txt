@@ -1,0 +1,36 @@
+ORDERS DATA CLEANING REPORT
+===================================
+Rows before cleaning: 126
+Rows after cleaning: 120
+Duplicate rows removed: 6
+
+Missing values before cleaning:
+order_id: 0
+order_date: 0
+customer_id: 0
+city: 0
+product: 0
+quantity: 10
+unit_price_inr: 0
+status: 0
+
+Missing values after cleaning:
+order_id: 0
+order_date: 0
+customer_id: 0
+city: 0
+product: 0
+quantity: 0
+unit_price_inr: 0
+status: 0
+
+REVENUE BY CITY - DELIVERED ORDERS
+city
+Indore     18824.0
+Jaipur     20703.0
+Lucknow    18968.0
+Mumbai     18273.0
+Nagpur     12019.0
+Pune       23609.0
+
+Total delivered revenue: Rs. 112,396.00
